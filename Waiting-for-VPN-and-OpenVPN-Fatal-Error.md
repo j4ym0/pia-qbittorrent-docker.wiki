@@ -26,6 +26,10 @@ fi
 ```
 [source](https://www.synoforum.com/threads/device-dev-net-tun-not-working-anymore-after-docker-update-18-09-0-0513.3074/post-14157)
 
+# Portainer
+Portainer may not fully expose the tun device or driver to the container. Additionally, its web interface might lack options for configuring advanced device or capability settings. To resolve this, use the Docker CLI or docker-compose, ensuring all required options `--device` and `--cap-add` are included. For more details, refer to the [Examples](#Examples).
+
+Some users have experienced issues accessing the Portainer web interface after adding the `--device` option through Portainer itself. It is recommended to use the Docker CLI or docker-compose to configure the `--device` option.
 
 # Examples
 

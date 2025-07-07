@@ -9,7 +9,7 @@ A more secure alternative is storing credentials in an `auth.conf` file. This me
 # Creating the file
 
 Create a simple text file with 2 lines. The first line just your PIA username and the second line your password.
-auth.conf
+
 ```bash
 PXXXXXXXX
 Pa$$W<>rd

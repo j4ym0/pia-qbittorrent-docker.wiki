@@ -4,7 +4,7 @@ Use the below table to specify the region for your container by using the enviro
 
 Port forwarding is supported on most PIA servers, but attempting to enable it on a server where it is not available will cause the container to fail to start. To toggle port forwarding, use the environment variable `-e PORT_FORWARDING=true` to enable or `-e PORT_FORWARDING=false` to disable the feature.
 
-| Region | Full Server Name | Port Forwarding |
+| PIA_REGION | Full Server Name | Port Forwarding |
 | ------ | ---------------- | --------------- |
 | andorra | Andorra | Yes |
 | united_arab_emirates | United Arab Emirates | Yes |

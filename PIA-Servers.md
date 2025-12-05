@@ -2,6 +2,8 @@
 
 Use the below table to specify the region for your container by using the environment variable `-e PIA_REGION="netherlands"`
 
+Taken from the list of [PIA regions](https://www.privateinternetaccess.com/vpn-server#servers-table) and formatted for use with the container e.g. _ in place of spaces, so DE Berlin becomes de_berlin
+
 Port forwarding is supported on most PIA servers, but attempting to enable it on a server where it is not available will cause the container to fail to start. To toggle port forwarding, use the environment variable `-e PORT_FORWARDING=true` to enable or `-e PORT_FORWARDING=false` to disable the feature.
 
 | PIA_REGION | Full Server Name | Port Forwarding |

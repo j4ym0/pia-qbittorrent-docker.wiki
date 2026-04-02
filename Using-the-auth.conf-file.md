@@ -15,6 +15,10 @@ PXXXXXXXX
 Pa$$W<>rd
 ```
 
+Always remember to secure the file with owner and permissions. Choose your permissions carefully but as an example. <br>
+`sudo chmod 400 /My/auth.conf` # only the owner can reed the file<br>
+`sudo chown 700:700 /My/auth.conf` # set the owner and group to the same as the pia-qbittorrent container user<br>
+
 # Attaching the file to the container
 
 To attach the file to the container use `-v /My/auth.conf:/auth.conf`. The `-e USER` and `-e PASSWORD` environment variables will be ignored when the /auth.conf file is present so these should be removed.

@@ -43,7 +43,6 @@ Port forwarding is supported on most PIA servers, but attempting to enable it on
 | de_berlin | DE Berlin | Yes |
 | de_frankfurt | DE Frankfurt | Yes |
 | de_germany_streaming_optimized | DE Germany Streaming Optimized | Yes |
-| dk_copenhagen | DK Copenhagen | Yes |
 | dk_streaming_optimized | DK Streaming Optimized | Yes |
 | ecuador | Ecuador | Yes |
 | egypt | Egypt | Yes |
@@ -176,4 +175,4 @@ Port forwarding is supported on most PIA servers, but attempting to enable it on
 | vietnam | Vietnam | Yes |
 
 
-Updated Feb 2026
+Updated Oct 2026
